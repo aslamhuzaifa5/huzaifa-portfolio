@@ -141,3 +141,4 @@ h1,h2,h3,.wordmark{font-family:"Fredoka",sans-serif}
 #short-form .thumb{aspect-ratio:9/16}
 #typography .video-grid,#salon-wedding .video-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
 #typography .thumb,#salon-wedding .thumb{aspect-ratio:9/16}
+.nav-ctas{display:flex;gap:10px;align-items:center}

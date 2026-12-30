@@ -33,7 +33,7 @@ export default async function Home() {
           <a href="#services">Services</a>
           <a href="#about">About</a>
         </nav>
-        <a className="btn dark" href={wa("Assalam-o-Alaikum Huzaifa, mujhe video editing ke liye baat karni hai.")} target="_blank">WhatsApp</a>
+        <span className="nav-ctas"><a className="btn light" href={`mailto:${s.email}`}>Email</a><a className="btn dark" href={wa("Assalam-o-Alaikum Huzaifa, mujhe video editing ke liye baat karni hai.")} target="_blank">WhatsApp</a></span>
       </header>
 
       <section className="hero" id="top">
