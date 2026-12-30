@@ -27,7 +27,7 @@ export default async function Home() {
       <header className="nav">
         <a href="#top" className="wordmark"><span className="script-h small">H</span>uzaifa</a>
         <nav className="pills">
-          {c.sections.map((sec) => (
+          {c.sections.filter((sec) => sec.category !== "typography").map((sec) => (
             <a key={sec.category} href={`#${sec.category}`}>{sec.title.replace(" Videos", "")}</a>
           ))}
           <a href="#services">Services</a>
@@ -68,7 +68,7 @@ export default async function Home() {
         </div>
       </div>
 
-      {c.sections.map((sec, idx) => {
+      {c.sections.filter((sec) => sec.category !== "typography").map((sec, idx) => {
         const vids = c.videos.filter((v) => v.category === sec.category);
         return (
           <section key={sec.category} id={sec.category} className="section">
@@ -99,7 +99,7 @@ export default async function Home() {
       </div>
 
       <section id="services" className="section">
-        <div className="section-head"><span className="section-num">06</span><div><h2>Services</h2><p>Jo chahiye, wohi milega — ek hi editor, poora package.</p></div></div>
+        <div className="section-head"><span className="section-num">05</span><div><h2>Services</h2><p>Jo chahiye, wohi milega — ek hi editor, poora package.</p></div></div>
         <div className="services-grid">
           {c.services.map((sv, i) => (
             <article key={sv.title} className="service-card">
@@ -111,7 +111,7 @@ export default async function Home() {
       </section>
 
       <section className="section">
-        <div className="section-head"><span className="section-num">07</span><div><h2>Why work with me</h2></div></div>
+        <div className="section-head"><span className="section-num">06</span><div><h2>Why work with me</h2></div></div>
         <div className="bento">
           {c.benefits.map((b, i) => (
             <article key={b.title} className={`bento-card ${i === 0 ? "wide" : ""}`}>
