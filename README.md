@@ -15,7 +15,7 @@ theek chalti hai.
 3. Project ban jaye to us ki **Project ID** copy kar lo
    (sanity.io/manage → tumhara project → Project ID wahan likhi hoti hai).
 
-## Step 2 — Vercel par deploy karo (purana portfolio replace)
+## Step 2 — Vercel par deploy karo (purana portfolio replace).
 
 Sab se asaan tareeqa GitHub hai:
 
