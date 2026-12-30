@@ -116,3 +116,28 @@ h1,h2,h3,.wordmark{font-family:"Fredoka",sans-serif}
   .bento-card.wide{grid-column:span 1}
   .portrait{max-height:420px}
 }
+
+/* --- animations update --- */
+.btn,.chip,.pills a,.socials a,.footer-links a{transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s,background .25s,color .25s}
+.btn:hover,.chip:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn:active,.chip:active{transform:translateY(0) scale(.97)}
+.pills a:hover,.socials a:hover,.footer-links a:hover{transform:translateY(-2px)}
+.footer-name>span{display:inline-block;animation:footerWave 3.2s ease-in-out infinite}
+.footer-name>span:nth-child(2){animation-delay:.12s}
+.footer-name>span:nth-child(3){animation-delay:.24s}
+.footer-name>span:nth-child(4){animation-delay:.36s}
+.footer-name>span:nth-child(5){animation-delay:.48s}
+.footer-name>span:nth-child(6){animation-delay:.6s}
+.footer-name>span:nth-child(7){animation-delay:.72s}
+@keyframes footerWave{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.video-card .thumb{transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .35s}
+.video-card:hover .thumb{transform:translateY(-6px) scale(1.02);box-shadow:0 18px 36px rgba(0,0,0,.2)}
+.service-card,.bento-card,.stat{transition:transform .3s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
+.service-card:hover,.bento-card:hover,.stat:hover{transform:translateY(-6px);box-shadow:0 16px 32px rgba(0,0,0,.14)}
+.cursor-dot{position:fixed;top:0;left:0;width:18px;height:18px;border:2px solid var(--ink);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .2s,height .2s,background .2s;mix-blend-mode:difference;border-color:#fff}
+.cursor-dot.grow{width:44px;height:44px;background:rgba(255,255,255,.9)}
+@media (hover:none){.cursor-dot{display:none}}
+#short-form .video-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+#short-form .thumb{aspect-ratio:9/16}
+#typography .video-grid,#salon-wedding .video-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+#typography .thumb,#salon-wedding .thumb{aspect-ratio:9/16}

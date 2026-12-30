@@ -1,4 +1,5 @@
 import "./globals.css";
+import Cursor from "./Cursor";
 
 export const metadata = {
   title: "Huzaifa Aslam — Senior Video Editor",
@@ -8,7 +9,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body><Cursor />{children}</body>
     </html>
   );
 }
