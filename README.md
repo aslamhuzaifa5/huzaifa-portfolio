@@ -6,7 +6,7 @@ aur Sanity CMS taake tum khud har section ki videos aur text badal sako.
 Jab tak Sanity connect nahi hota, website default content ke saath bilkul
 theek chalti hai.
 
-## Step 1 — Sanity account aur project banao (5 minute, free)
+## Step 1 — Sanity account aur project banao (5 minute, free).
 
 1. https://www.sanity.io par jao, apni email (aslamhuzaifa5@gmail.com) se
    free account banao.
