@@ -5,8 +5,8 @@ import { schemaTypes } from "./sanity/schemas";
 export default defineConfig({
   name: "huzaifa-portfolio",
   title: "Huzaifa Portfolio Studio",
-  projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || "your-project-id",
-  dataset: process.env.NEXT_PUBLIC_SANITY_DATASET || "production",
+  projectId: "2zx7c1z4",
+  dataset: "production",
   basePath: "/studio",
   plugins: [structureTool()],
   schema: { types: schemaTypes },
