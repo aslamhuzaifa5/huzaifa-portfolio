@@ -1,4 +1,5 @@
 import { getContent } from "../lib/sanity";
+import VideoCard from "./VideoCard";
 
 export const revalidate = 60;
 
@@ -80,19 +81,16 @@ export default async function Home() {
             </div>
             <div className="video-grid">
               {vids.map((v) => (
-                <a key={v._id || v.title} className="video-card" href={v.url} target="_blank" rel="noreferrer">
-                  <div className="thumb" style={v.thumbnailUrl ? { backgroundImage: `url(${v.thumbnailUrl})` } : undefined}>
-                    <span className="play">▶</span>
-                  </div>
-                  <h3>{v.title}</h3>
-                </a>
+                <VideoCard key={v._id || v.title} video={v} />
               ))}
               {vids.length === 0 && <p className="empty">Videos jald aa rahi hain.</p>}
             </div>
-            <a className="btn grey" href={s.youtube} target="_blank">▶&nbsp; Visit my channel on YouTube</a>
           </section>
         );
       })}
+      <div className="yt-row">
+        <a className="btn grey" href={s.youtube} target="_blank">▶&nbsp; Visit my channel on YouTube</a>
+      </div>
 
       <div className="marquee tools" aria-hidden="true">
         <div className="marquee-track reverse">
